@@ -1,5 +1,3 @@
-[#example_json]
-
 Example JSONs
 
 .Bill where prices are split equally on everyone (creditor, and debtors)
