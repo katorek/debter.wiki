@@ -1,8 +1,8 @@
-[[example_json]]
+[#example_json]
 
 Example JSONs
 
-.Bill with spl
+.Bill where prices are split equally on everyone (creditor, and debtors)
 ```
 {
     "creditor":"creditor",
@@ -19,6 +19,10 @@ Example JSONs
         }
     ]
 }
+```
+
+Bill with 
+```
 ```
 
 .Debt
