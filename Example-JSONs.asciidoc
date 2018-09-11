@@ -37,7 +37,7 @@
 }
 ```
 
-=== Bill with personal items
+=== Combined bill
 ```json
 {
     "creditor": "creditor",
@@ -57,8 +57,7 @@
 }
 ```
 
-
-.Debt
-```
-dsa
+=== Debt
+```json
+{}
 ```
