@@ -8,4 +8,4 @@
 * `POST /debts` - parses JSON debt, merges with current merge if found and saves to database
 * `DELETE /debts` - delete ale existing debts - for testing purpose
 
-Example JSONs <<examples_json>>
+ link:Example-JSONs[Example JSONs]
