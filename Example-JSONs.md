@@ -1,6 +1,7 @@
 = Example JSONs
 
 === Bill where prices are split equally on everyone (creditor, and debtors)
+
 ```json
 {
     "creditor": "creditor",
